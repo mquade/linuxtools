@@ -50,7 +50,7 @@ EOT
 
 apt update
 apt dist-upgrade -y
-apt install -y apt-transport-https ca-certificates curl dirmngr dnsutils dos2unix git gnupg htop lvm2 lsb-release man mc multitail nano ncdu net-tools pwgen python3-pip rsync screen sudo unzip ufw vim-nox wget whois
+apt install -y apt-transport-https ca-certificates curl dirmngr dnsutils dos2unix git gnupg htop lvm2 lsb-release man mc multitail nano ncdu net-tools pwgen python3-pip rsync screen sudo unzip ufw vim-nox wget whois molly-guard
 
 install -m 0755 -d /etc/apt/keyrings
 curl -fsSL https://download.docker.com/linux/debian/gpg | gpg --dearmor -o /etc/apt/keyrings/docker.gpg
